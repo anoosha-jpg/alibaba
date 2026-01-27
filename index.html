@@ -1,11 +1,539 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>GlobalTrade - The Leading B2B Ecommerce Platform for Global Trade</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
 </head>
+
 <body>
-    
+    <!-- Top Banner -->
+    <div class="top-banner">
+        <div class="banner-content">
+            <span>🎉 200K+ Trending Sourcing Lists, Up To 20% Off</span>
+            <span>Explore Now</span>
+            <div class="countdown">
+                <span>Starts in</span>
+                <span id="hours">05</span>:
+                <span id="minutes">39</span>:
+                <span id="seconds">01</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <!-- <div class="header-top">
+            <div class="header-top-content">
+                <div>Deliver to: 🇵🇰 Pakistan | English-USD</div>
+                <ul class="header-links">
+                    <li><a href="#help">Help Center</a></li>
+                    <li><a href="#app">App & Extension</a></li>
+                    <li><a href="#supplier">Become a Supplier</a></li>
+                </ul>
+            </div>
+        </div> -->
+        <!-- <div class="header-main">
+            <a href="#" class="logo">GlobalTrade</a>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="#categories">All Categories</a></li>
+                    <li><a href="#featured">Featured Selection</a></li>
+                    <li><a href="#protection">Order Protection</a></li>
+                    <li><a href="#ai">AI Sourcing Agent</a></li>
+                    <li><a href="#buyer">Buyer Central</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="#" class="btn btn-secondary">Sign In</a>
+                <a href="#" class="btn btn-primary">Join Free</a>
+            </div>
+        </div>
+    </header> -->
+
+
+        <!-- <header>
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm p-3">
+    <div class="container-fluid">
+      <a href="#" class="logo">GlobalTrade</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent"
+        aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0 " style="margin-left: 150px;">
+          <li class="nav-item"><a class="nav-link" href="#categories">All Categories</a></li>
+          <li class="nav-item"><a class="nav-link" href="#featured">Featured Selection</a></li>
+          <li class="nav-item"><a class="nav-link" href="#protection">Order Protection</a></li>
+          <li class="nav-item"><a class="nav-link" href="#ai">AI Sourcing Agent</a></li>
+          <li class="nav-item"><a class="nav-link" href="#buyer">Buyer Central</a></li>
+        </ul>
+->
+        <div class="d-flex gap-2">
+          <a href="#" class="btn btn-secondary">Sign In</a>
+          <a href="#" class="btn btn-primary">Join Free</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+</header> -->
+
+
+
+
+
+
+
+
+
+
+
+
+        <header>
+            <nav class="navbar navbar-expand-lg bg-white shadow-sm px-4">
+                <div class="container-fluid">
+
+                    <!-- Logo -->
+                    <a href="#" class="logo navbar-brand">GlobalTrade</a>
+
+                    <!-- Toggle Button -->
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false"
+                        aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <!-- Nav Links -->
+                    <div class="collapse navbar-collapse" id="navbarContent">
+                        <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-4">
+                            <li class="nav-item"><a class="nav-link" href="#categories">All Categories</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#featured">Featured Selection</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#protection">Order Protection</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#ai">AI Sourcing Agent</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#buyer">Buyer Central</a></li>
+                        </ul>
+
+                        <!-- Buttons -->
+                        <div class="d-flex gap-2">
+                            <a href="#" class="btn btn-secondary">Sign In</a>
+                            <a href="#" class="btn btn-primary">Join Free</a>
+                        </div>
+                    </div>
+
+                </div>
+            </nav>
+        </header>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1>The Leading B2B Ecommerce Platform<br>for Global Trade</h1>
+                <p>Connect with millions of verified suppliers and discover endless business opportunities worldwide</p>
+
+                <div class="search-container">
+                    <div class="search-bar">
+                        <input type="text" placeholder="Search for products, suppliers, or categories..."
+                            id="searchInput">
+                        <button onclick="performSearch()">Search</button>
+                    </div>
+                </div>
+
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">📦</div>
+                        <h3>Millions of Business Offerings</h3>
+                        <p>Explore products and suppliers for your business from millions of offerings worldwide.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">✓</div>
+                        <h3>Assured Quality & Transactions</h3>
+                        <p>Ensure production quality from verified suppliers, with orders protected from payment to
+                            delivery.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🛒</div>
+                        <h3>One-Stop Trading Solution</h3>
+                        <p>Order seamlessly from product search to order management, payment, and fulfillment.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🎯</div>
+                        <h3>Tailored Trading Experience</h3>
+                        <p>Get curated benefits like exclusive discounts, enhanced protection, and extra support.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="stats">
+            <div class="stats-content">
+                <h2>Explore Millions of Offerings Tailored to Your Business Needs</h2>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <div class="stat-number">200M+</div>
+                        <div class="stat-label">Products</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">200K+</div>
+                        <div class="stat-label">Suppliers</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">5,900</div>
+                        <div class="stat-label">Product Categories</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">200+</div>
+                        <div class="stat-label">Countries & Regions</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categories Section -->
+        <section class="categories" id="categories">
+            <div class="section-content">
+                <div class="section-header">
+                    <h2>Discover Products by Category</h2>
+                    <p>Browse through thousands of product categories to find exactly what your business needs</p>
+                </div>
+                <div class="categories-grid">
+                    <div class="category-card">
+                        <div class="category-icon">💻</div>
+                        <h4>Consumer Electronics</h4>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-icon">🏠</div>
+                        <h4>Home & Garden</h4>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-icon">⚙️</div>
+                        <h4>Machinery</h4>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-icon">👗</div>
+                        <h4>Apparel</h4>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-icon">🎨</div>
+                        <h4>Beauty & Care</h4>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-icon">🔧</div>
+                        <h4>Tools & Hardware</h4>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-icon">🪑</div>
+                        <h4>Furniture</h4>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-icon">⚽</div>
+                        <h4>Sports</h4>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-icon">💎</div>
+                        <h4>Jewelry</h4>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-icon">🧸</div>
+                        <h4>Toys & Kids</h4>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-icon">🚗</div>
+                        <h4>Auto Parts</h4>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-icon">📦</div>
+                        <h4>Packaging</h4>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-icon">🏀</div>
+                        <h4>Sports</h4>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-icon">🌱</div>
+                        <h4>Environment</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Products Section -->
+        <section class="products" id="featured">
+            <div class="section-content">
+                <div class="section-header">
+                    <h2>Discover Your Next Business Opportunity</h2>
+                    <p>Trending products, new arrivals, and top deals curated for your business</p>
+                </div>
+                <div class="products-grid">
+                    <div class="product-card">
+                        <div class="product-image">📱</div>
+                        <div class="product-info">
+                            <div class="product-title">Premium Phone Accessories Set</div>
+                            <div class="product-price">$12.50 - $18.99</div>
+                            <div class="product-meta">MOQ: 100 pieces | 1,234 sold</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">💡</div>
+                        <div class="product-info">
+                            <div class="product-title">LED Smart Bulbs Collection</div>
+                            <div class="product-price">$3.20 - $5.80</div>
+                            <div class="product-meta">MOQ: 500 pieces | 5,678 sold</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">👕</div>
+                        <div class="product-info">
+                            <div class="product-title">Cotton T-Shirts Wholesale</div>
+                            <div class="product-price">$2.50 - $4.20</div>
+                            <div class="product-meta">MOQ: 200 pieces | 8,901 sold</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">⌚</div>
+                        <div class="product-info">
+                            <div class="product-title">Smart Watch Series</div>
+                            <div class="product-price">$25.00 - $45.00</div>
+                            <div class="product-meta">MOQ: 50 pieces | 3,456 sold</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🎒</div>
+                        <div class="product-info">
+                            <div class="product-title">Backpack Collection</div>
+                            <div class="product-price">$8.50 - $15.99</div>
+                            <div class="product-meta">MOQ: 100 pieces | 2,345 sold</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🧴</div>
+                        <div class="product-info">
+                            <div class="product-title">Skincare Products Set</div>
+                            <div class="product-price">$6.80 - $12.50</div>
+                            <div class="product-meta">MOQ: 300 pieces | 4,567 sold</div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🌿</div>
+                        <div class="product-info">
+                            <div class="product-title">Eco-Friendly Bamboo Products</div>
+                            <div class="product-price">$3.50 - $8.90</div>
+                            <div class="product-meta">MOQ: 200 pieces | 3,120 sold</div>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <div class="product-image">🏏</div>
+                        <div class="product-info">
+                            <div class="product-title">Professional Sports Equipment Set</div>
+                            <div class="product-price">$15.00 - $45.00</div>
+                            <div class="product-meta">MOQ: 100 pieces | 1,845 sold</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trust Section -->
+        <section class="trust" id="protection">
+            <div class="section-content">
+                <div class="section-header">
+                    <h2>Trade with Confidence</h2>
+                    <p>From production quality to purchase protection</p>
+                </div>
+                <div class="trust-grid">
+                    <div class="trust-item">
+                        <div class="trust-badge">✓</div>
+                        <div class="trust-content">
+                            <h3>Ensure Production Quality</h3>
+                            <p>Connect with suppliers that have third-party-verified credentials and capabilities. Look
+                                for
+                                the "Verified" badge to begin sourcing with experienced suppliers your business can rely
+                                on.
+                            </p>
+                            <div class="trust-links">
+                                <a href="#">Watch video →</a>
+                                <a href="#">Learn more →</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="trust-item">
+                        <div class="trust-badge">🛡️</div>
+                        <div class="trust-content">
+                            <h3>Protected Transactions</h3>
+                            <p>Source confidently with secure payment options, protection against product or shipping
+                                issues, and mediation support for any purchase-related concerns when you order on
+                                GlobalTrade.</p>
+                            <div class="trust-links">
+                                <a href="#">Watch video →</a>
+                                <a href="#">Learn more →</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials">
+            <div class="section-content">
+                <div class="section-header">
+                    <h2>Trusted by Businesses Worldwide</h2>
+                    <p>See how entrepreneurs and enterprises grow with GlobalTrade</p>
+                </div>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <div class="quote-icon">"</div>
+                        <div class="testimonial-text">
+                            As an entrepreneur in the beauty industry, I've been devoted to creating original products.
+                            GlobalTrade has been my trusted partner in this process, connecting me with reliable
+                            suppliers
+                            worldwide.
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">EJ</div>
+                            <div class="author-info">
+                                <h4>Eva Johnson</h4>
+                                <p>Founder of Beauty Essentials</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="quote-icon">"</div>
+                        <div class="testimonial-text">
+                            Once I discovered GlobalTrade, I was amazed at how many options I had with suppliers from
+                            all
+                            over the world. The platform made it incredibly easy to find exactly what I needed.
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">DM</div>
+                            <div class="author-info">
+                                <h4>David Martinez</h4>
+                                <p>CEO of TechStart Solutions</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="quote-icon">"</div>
+                        <div class="testimonial-text">
+                            GlobalTrade is a game changer for small businesses like us. We were able to find the exact
+                            products we needed, and I don't think we could have sourced anything without this platform.
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">SW</div>
+                            <div class="author-info">
+                                <h4>Sarah Wilson</h4>
+                                <p>Founder of EcoHome Goods</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta">
+            <div class="cta-content">
+                <h2>Ready to Get Started?</h2>
+                <p>Explore millions of products from trusted suppliers by signing up today!</p>
+                <a href="#" class="btn">Sign Up Free</a>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <div class="footer-content">
+                <div class="footer-grid">
+                    <div class="footer-column">
+                        <h4>Get Support</h4>
+                        <ul>
+                            <li><a href="#">Help Center</a></li>
+                            <li><a href="#">Live Chat</a></li>
+                            <li><a href="#">Check Order Status</a></li>
+                            <li><a href="#">Refunds</a></li>
+                            <li><a href="#">Report Abuse</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Payments & Protection</h4>
+                        <ul>
+                            <li><a href="#">Safe & Easy Payments</a></li>
+                            <li><a href="#">Money-back Policy</a></li>
+                            <li><a href="#">On-time Shipping</a></li>
+                            <li><a href="#">After-sales Protection</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Source on GlobalTrade</h4>
+                        <ul>
+                            <li><a href="#">Request for Quotation</a></li>
+                            <li><a href="#">Membership Program</a></li>
+                            <li><a href="#">Logistics Services</a></li>
+                            <li><a href="#">Sales Tax & VAT</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Sell on GlobalTrade</h4>
+                        <ul>
+                            <li><a href="#">Start Selling</a></li>
+                            <li><a href="#">Seller Central</a></li>
+                            <li><a href="#">Become Verified</a></li>
+                            <li><a href="#">Partnerships</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>About Us</h4>
+                        <ul>
+                            <li><a href="#">About GlobalTrade</a></li>
+                            <li><a href="#">Corporate Responsibility</a></li>
+                            <li><a href="#">News Center</a></li>
+                            <li><a href="#">Careers</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="footer-bottom">
+                    <p>© 2025 GlobalTrade. All rights reserved.</p>
+                    <div class="payment-methods">
+                        <div class="payment-icon">VISA</div>
+                        <div class="payment-icon">MC</div>
+                        <div class="payment-icon">AMEX</div>
+                        <div class="payment-icon">PayPal</div>
+                        <div class="payment-icon">GPay</div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+        <script src="./index.js"></script>
+        <!-- Bootstrap JS Bundle -->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
 </body>
+
 </html>
